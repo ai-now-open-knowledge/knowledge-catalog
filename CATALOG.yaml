@@ -1,0 +1,13 @@
+schema_version: 1
+organization: AI-Now-Open-Knowledge
+collections:
+  - id: renaissance-wiki
+    domain: humanities/art-history
+    repository: https://github.com/AI-Now-Open-Knowledge/renaissance-wiki
+    status: draft
+    language: en
+  - id: pc-troubleshooting
+    domain: technology/troubleshooting
+    repository: https://github.com/AI-Now-Open-Knowledge/pc-troubleshooting
+    status: draft
+    language: en
