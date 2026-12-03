@@ -1,0 +1,40 @@
+{
+  "schema": "berkeley-thesis-llm-wiki-citation-v1",
+  "required_fields": [
+    "citation_id",
+    "source_work",
+    "pdf_page",
+    "printed_page",
+    "evidence_kind",
+    "review_status",
+    "quotation_status"
+  ],
+  "evidence_kind_values": [
+    "author_printed_prose",
+    "bibliography_entry",
+    "endnote_transcription",
+    "instructor_annotation",
+    "modern_editorial_note"
+  ],
+  "review_status_values": [
+    "ocr_only",
+    "first_pass_reviewed",
+    "provisional_mapping",
+    "unresolved",
+    "image_verified_exact"
+  ],
+  "quotation_status_values": [
+    "not_approved",
+    "approved_after_exact_scan_check"
+  ],
+  "example": {
+    "citation_id": "THESIS-PDF-032-CRITICAL",
+    "source_work": "Computer User Interface and “Postmodern” Society: Iron Cage or Sweet Liberty?",
+    "pdf_page": 32,
+    "printed_page": 30,
+    "evidence_kind": "author_printed_prose",
+    "review_status": "first_pass_reviewed",
+    "quotation_status": "not_approved",
+    "notes": "This is a schema example, not an approved quote."
+  }
+}

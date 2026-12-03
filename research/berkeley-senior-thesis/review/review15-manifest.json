@@ -1,0 +1,16 @@
+{
+  "version": "Review 15",
+  "source_review": 14,
+  "canonical_citation_count": 34,
+  "html_sup": 23,
+  "bracket": 6,
+  "missing_representation": [
+    16,
+    17,
+    18,
+    21,
+    22
+  ],
+  "endnote_mapping_status": "provisional",
+  "transcription_status": "not_final"
+}

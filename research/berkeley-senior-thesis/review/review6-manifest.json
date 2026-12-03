@@ -1,0 +1,19 @@
+{
+  "review": "Review 6",
+  "edition_stage": "source-critical apparatus",
+  "source_pdf_pages": 36,
+  "carry_forward_from": "Review 5 (unchanged author text)",
+  "endnotes_transcribed": 34,
+  "bibliography_records": 28,
+  "body_endnote_links_verified": 0,
+  "exact_quotations_approved": 0,
+  "new_files": [
+    "review/note-crosswalk-review6.md",
+    "review/note-crosswalk-review6.json",
+    "review/page-status-review6.json",
+    "review/critical-issues-review6.md",
+    "review/citation-schema-review6.json",
+    "raw/berkeley-senior-thesis-review6.md"
+  ],
+  "public_release_ready": false
+}

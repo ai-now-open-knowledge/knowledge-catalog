@@ -1,0 +1,48 @@
+{
+  "phase": "review3",
+  "pdf_pages": 36,
+  "visually_reviewed_intro_pages": [
+    3,
+    4,
+    5,
+    6
+  ],
+  "review1_endnotes_bibliography_pages": [
+    33,
+    34,
+    35,
+    36
+  ],
+  "unreviewed_body_pdf_pages": [
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32
+  ],
+  "source_of_truth": "Thesis - University of California, Berkeley.pdf",
+  "notes": "PDF pp7-14 first image-assisted cleanup; unresolved readings recorded; not a fully certified transcription",
+  "visually_reviewed_part_i_pages": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+  ]
+}

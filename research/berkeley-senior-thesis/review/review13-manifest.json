@@ -1,0 +1,35 @@
+{
+  "review": 13,
+  "source_pdf_sha256": "aec12ffdfd0dc6ab7df3c5d64e46f75f5ede14157a0948691d8303b110e5e030",
+  "pdf_pages_examined": [
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32
+  ],
+  "part_iii_pages_retranscribed": [
+    26,
+    27,
+    28,
+    29,
+    30
+  ],
+  "conclusion_pages_reinspected": [
+    31,
+    32
+  ],
+  "printed_superscripts_visible": [
+    29,
+    30,
+    31,
+    32,
+    33,
+    34
+  ],
+  "endnotes_mapping": "provisional",
+  "full_verbatim_certified": false,
+  "individual_change_examples": 9
+}

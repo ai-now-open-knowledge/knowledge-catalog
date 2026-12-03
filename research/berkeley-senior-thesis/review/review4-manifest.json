@@ -1,0 +1,42 @@
+{
+  "review": "4",
+  "source_pdf": "Thesis - University of California, Berkeley.pdf",
+  "source_pages_total": 36,
+  "part_ii_pdf_pages": [
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25
+  ],
+  "part_ii_printed_pages": [
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23
+  ],
+  "review_level": "selective first-pass image-assisted OCR cleanup; not a definitive transcript",
+  "previous_review": "3",
+  "next_pdf_pages": [
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32
+  ]
+}

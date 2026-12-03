@@ -1,0 +1,31 @@
+{
+  "review": 11,
+  "scope": "Part I second-pass image comparison",
+  "pdf_pages": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+  ],
+  "printed_pages": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "marker_repairs_confirmed": 15,
+  "marker_repair_candidates": 15,
+  "source_pdf_sha256": "aec12ffdfd0dc6ab7df3c5d64e46f75f5ede14157a0948691d8303b110e5e030",
+  "status": "second-pass image inspection and targeted transcript repairs; not independently double-keyed",
+  "original_pdf_unchanged": true,
+  "endnotes_mapping": "provisional",
+  "public_git_push": false
+}

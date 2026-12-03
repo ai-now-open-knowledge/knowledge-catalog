@@ -1,0 +1,18 @@
+pdf_page,printed_page,original_ocr,review11_reading,evidence,matches,reason
+7,5,were as big as a room.',were as big as a room.<sup>1</sup>,scan_verified_superscript,1,Printed superscript 1 misread as apostrophe
+7,5,computer industry frontier.’,computer industry frontier.<sup>2</sup>,scan_verified_superscript,1,Printed superscript 2 misread as curly quote
+8,6,such as writing love letters.’,such as writing love letters.<sup>3</sup>,scan_verified_superscript,1,Printed superscript 3
+8,6,first chess-playing program.’,first chess-playing program.<sup>4</sup>,scan_verified_superscript,1,Printed superscript 4
+8,6,programs that time.°,programs that time.<sup>5</sup>,scan_verified_superscript,1,Printed superscript 5
+8,6,entered many families’ lives.°,entered many families’ lives.<sup>6</sup>,scan_verified_superscript,1,Printed superscript 6
+9,7,"started to sell in
+1975.’","started to sell in
+1975.<sup>7</sup>",scan_verified_superscript,1,Printed superscript 7
+10,8,their individual desires.”,their individual desires.<sup>8</sup>,scan_verified_superscript,1,Printed superscript 8 following the sentence
+10,8,it.”” These computer users,it.”<sup>9</sup> These computer users,scan_verified_superscript,1,Printed superscript 9 after quoted hacker definition
+10,8,specifically designed for ordinary users. '°,specifically designed for ordinary users.<sup>10</sup>,scan_verified_superscript,1,Printed superscript 10
+11,9,Apple's market share.'? GUI,Apple's market share.<sup>11</sup> GUI,scan_verified_superscript,1,Printed superscript 11
+11,9,continued to develop X window after MIT.'” X,continued to develop X window after MIT.<sup>12</sup> X,scan_verified_superscript,1,Printed superscript 12
+11,9,at work and on projects. »,at work and on projects.<sup>13</sup>,scan_verified_superscript,1,Printed superscript 13
+12,10,"modems, and network cards.'*","modems, and network cards.<sup>14</sup>",scan_verified_superscript,1,Printed superscript 14
+12,10,"by the appearance for AOL.""",by the appearance for AOL.<sup>15</sup>,scan_verified_superscript,1,Printed superscript 15

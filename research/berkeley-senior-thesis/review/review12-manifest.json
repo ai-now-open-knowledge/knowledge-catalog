@@ -1,0 +1,32 @@
+{
+  "review": "12",
+  "basis": "Review 11",
+  "source_pdf_pages": [
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25
+  ],
+  "scope": "targeted visual second-pass of Part II",
+  "correction_count": 27,
+  "uncertain_matches_not_applied": [
+    {
+      "page": 22,
+      "snippet": "There are still people\nunder my apartment garage door, the door will still close itself."
+    },
+    {
+      "page": 24,
+      "snippet": "They present us with problems concealing cultural globalization; GUIs constructed"
+    }
+  ],
+  "claims_verified_externally": false,
+  "complete_verbatim_certification": false,
+  "published_to_github": false
+}

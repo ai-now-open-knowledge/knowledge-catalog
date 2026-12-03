@@ -1,0 +1,720 @@
+{
+  "schema": "critical-edition-note-crosswalk-v1",
+  "status": "editorial_candidates_only",
+  "source": "Thesis - University of California, Berkeley.pdf",
+  "review_baseline": "Review 5",
+  "records": [
+    {
+      "editorial_note_id": 1,
+      "endnote_transcription": "See Microsoft Encarta 2000 (1999) “Computers”.",
+      "bibliography_candidate": "Encarta 2000",
+      "bibliography_mapping_status": "provisional_not_verified",
+      "comparison_note": "clear work/title match",
+      "body_occurrence_candidates": [],
+      "body_candidate_count": 0,
+      "body_link_status": "unverified_keyword_only",
+      "source_pdf_page_endnotes": 33,
+      "note_number_authority": "editorial_sequential_not_verified_as_printed"
+    },
+    {
+      "editorial_note_id": 2,
+      "endnote_transcription": "See Cowan Schwartz, *A Social History of American Technology* (1997) 273.",
+      "bibliography_candidate": "A Social History of American Technology",
+      "bibliography_mapping_status": "provisional_not_verified",
+      "comparison_note": "date discrepancy (1997 vs 2000)",
+      "body_occurrence_candidates": [],
+      "body_candidate_count": 0,
+      "body_link_status": "unverified_keyword_only",
+      "source_pdf_page_endnotes": 33,
+      "note_number_authority": "editorial_sequential_not_verified_as_printed"
+    },
+    {
+      "editorial_note_id": 3,
+      "endnote_transcription": "See Anonymous, *A history of the computer*: “Electronic” (2000).",
+      "bibliography_candidate": "A History of the Computer",
+      "bibliography_mapping_status": "provisional_not_verified",
+      "comparison_note": "provisional source/title match",
+      "body_occurrence_candidates": [],
+      "body_candidate_count": 0,
+      "body_link_status": "unverified_keyword_only",
+      "source_pdf_page_endnotes": 33,
+      "note_number_authority": "editorial_sequential_not_verified_as_printed"
+    },
+    {
+      "editorial_note_id": 4,
+      "endnote_transcription": "See Russell, *Artificial Intelligence* (1995) 122.",
+      "bibliography_candidate": "Artificial Intelligence A Modern Approach",
+      "bibliography_mapping_status": "provisional_not_verified",
+      "comparison_note": "probable shortened work title",
+      "body_occurrence_candidates": [
+        {
+          "pdf_page": 8,
+          "printed_page": 6,
+          "keyword": "artificial intelligence",
+          "context": "lture. Alan Turing, the father of computer science and artificial intelligence, believed that computers were suitable for doing other things besides calculation, s"
+        },
+        {
+          "pdf_page": 15,
+          "printed_page": 13,
+          "keyword": "artificial intelligence",
+          "context": "time, and ethics. For example, well developed CUIs and artificial intelligence in the form of virtual pets or electronics pets, create new confusions between human"
+        },
+        {
+          "pdf_page": 24,
+          "printed_page": 22,
+          "keyword": "artificial intelligence",
+          "context": "ent of CUIs will blur the distinction between life and artificial intelligence, hence presenting us with an ethical dilemma. Although contemporary “artificial life"
+        },
+        {
+          "pdf_page": 27,
+          "printed_page": 25,
+          "keyword": "artificial intelligence",
+          "context": "is starting to be buried because of the discovery of artificial intelligence and the code of deoxyribonucleic acid (DNA). Space and time became less important b"
+        },
+        {
+          "pdf_page": 29,
+          "printed_page": 27,
+          "keyword": "artificial intelligence",
+          "context": "users to live ayer reality and various virtual worlds. Artificial intelligence is capable of taking over the jobs only humans were capable of doing before. Modern"
+        },
+        {
+          "pdf_page": 30,
+          "printed_page": 28,
+          "keyword": "artificial intelligence",
+          "context": "lay around if they want. Besides CUIs, computers, and artificial intelligence, there are also many post-modern artifacts that challenge traditional reason and pro"
+        }
+      ],
+      "body_candidate_count": 6,
+      "body_link_status": "unverified_keyword_only",
+      "source_pdf_page_endnotes": 33,
+      "note_number_authority": "editorial_sequential_not_verified_as_printed"
+    },
+    {
+      "editorial_note_id": 5,
+      "endnote_transcription": "See Anonymous, FSF.ORG GNU GNU Overview (2000).",
+      "bibliography_candidate": "Overview of the GNU Project",
+      "bibliography_mapping_status": "provisional_not_verified",
+      "comparison_note": "ambiguous FSF/GNU attribution",
+      "body_occurrence_candidates": [
+        {
+          "pdf_page": 10,
+          "printed_page": 8,
+          "keyword": "GNU",
+          "context": "hacker. According to Richard Stallman, the founder of GNU (GNU’s Not Unix) project, the use of \"hacker\" to mean \"security breaker\" is confusio"
+        }
+      ],
+      "body_candidate_count": 1,
+      "body_link_status": "unverified_keyword_only",
+      "source_pdf_page_endnotes": 33,
+      "note_number_authority": "editorial_sequential_not_verified_as_printed"
+    },
+    {
+      "editorial_note_id": 6,
+      "endnote_transcription": "See Anonymous, *Computer History* (2000).",
+      "bibliography_candidate": "A History of the Computer",
+      "bibliography_mapping_status": "provisional_not_verified",
+      "comparison_note": "possible related source; not confirmed identical",
+      "body_occurrence_candidates": [],
+      "body_candidate_count": 0,
+      "body_link_status": "unverified_keyword_only",
+      "source_pdf_page_endnotes": 33,
+      "note_number_authority": "editorial_sequential_not_verified_as_printed"
+    },
+    {
+      "editorial_note_id": 7,
+      "endnote_transcription": "See Anonymous, *A history of the computer*: “Personal Computer” (2000).",
+      "bibliography_candidate": "A History of the Computer",
+      "bibliography_mapping_status": "provisional_not_verified",
+      "comparison_note": "provisional source/title match",
+      "body_occurrence_candidates": [],
+      "body_candidate_count": 0,
+      "body_link_status": "unverified_keyword_only",
+      "source_pdf_page_endnotes": 33,
+      "note_number_authority": "editorial_sequential_not_verified_as_printed"
+    },
+    {
+      "editorial_note_id": 8,
+      "endnote_transcription": "See Powell, *Postmodernism for Beginners* (1998) 22.",
+      "bibliography_candidate": "Postmodernism for Beginner",
+      "bibliography_mapping_status": "provisional_not_verified",
+      "comparison_note": "title/year variants",
+      "body_occurrence_candidates": [
+        {
+          "pdf_page": 3,
+          "printed_page": 1,
+          "keyword": "postmodernism",
+          "context": "nalyze social theorists' ideas concerning progress and postmodernism, how it relates to the invention of the CUI and my point of view of CUIs (Part III)."
+        },
+        {
+          "pdf_page": 26,
+          "printed_page": 24,
+          "keyword": "postmodernism",
+          "context": "**Section:** III. CUI, Progress, and Postmodernism <!-- Source: original scanned PDF, page 26; selective OCR correction, not final ver"
+        }
+      ],
+      "body_candidate_count": 2,
+      "body_link_status": "unverified_keyword_only",
+      "source_pdf_page_endnotes": 33,
+      "note_number_authority": "editorial_sequential_not_verified_as_printed"
+    },
+    {
+      "editorial_note_id": 9,
+      "endnote_transcription": "See Jonas, *A Free Software Foundation GNU Overview* (2000).",
+      "bibliography_candidate": "Overview of the GNU Project",
+      "bibliography_mapping_status": "provisional_not_verified",
+      "comparison_note": "ambiguous Jonas/FSF attribution",
+      "body_occurrence_candidates": [
+        {
+          "pdf_page": 10,
+          "printed_page": 8,
+          "keyword": "GNU",
+          "context": "hacker. According to Richard Stallman, the founder of GNU (GNU’s Not Unix) project, the use of \"hacker\" to mean \"security breaker\" is confusio"
+        }
+      ],
+      "body_candidate_count": 1,
+      "body_link_status": "unverified_keyword_only",
+      "source_pdf_page_endnotes": 33,
+      "note_number_authority": "editorial_sequential_not_verified_as_printed"
+    },
+    {
+      "editorial_note_id": 10,
+      "endnote_transcription": "See Smith, *Fumbling the Future* (1988) 13.",
+      "bibliography_candidate": "Fumbling the Future",
+      "bibliography_mapping_status": "provisional_not_verified",
+      "comparison_note": "clear work/title match",
+      "body_occurrence_candidates": [],
+      "body_candidate_count": 0,
+      "body_link_status": "unverified_keyword_only",
+      "source_pdf_page_endnotes": 33,
+      "note_number_authority": "editorial_sequential_not_verified_as_printed"
+    },
+    {
+      "editorial_note_id": 11,
+      "endnote_transcription": "See Anonymous, *Apple History* (2000).",
+      "bibliography_candidate": "Apple History",
+      "bibliography_mapping_status": "provisional_not_verified",
+      "comparison_note": "multiple possible bibliography entries",
+      "body_occurrence_candidates": [
+        {
+          "pdf_page": 10,
+          "printed_page": 8,
+          "keyword": "Macintosh",
+          "context": "developed the GUI in 1972 for business use, the Apple Macintosh was the first personal computer to use the GUI design and it was the first computer"
+        },
+        {
+          "pdf_page": 21,
+          "printed_page": 19,
+          "keyword": "Macintosh",
+          "context": "as switching from s Microsoft Windows environment to a Macintosh environment, but are also relevant to daily life and society. They include the diffi"
+        },
+        {
+          "pdf_page": 23,
+          "printed_page": 21,
+          "keyword": "Macintosh",
+          "context": "st famous two examples will be keyboard design and the Macintosh trashcan icon. Professional typists are not able to maximize their speed because key"
+        }
+      ],
+      "body_candidate_count": 3,
+      "body_link_status": "unverified_keyword_only",
+      "source_pdf_page_endnotes": 33,
+      "note_number_authority": "editorial_sequential_not_verified_as_printed"
+    },
+    {
+      "editorial_note_id": 12,
+      "endnote_transcription": "See Myers, *The Unix Reference Desk* “The X Window System” (2000).",
+      "bibliography_candidate": "The Unix Reference Desk",
+      "bibliography_mapping_status": "provisional_not_verified",
+      "comparison_note": "clear work/title match",
+      "body_occurrence_candidates": [
+        {
+          "pdf_page": 4,
+          "printed_page": 2,
+          "keyword": "X Window",
+          "context": "environment of business and science-use computers. The X window System for Unix, the scientific and business operating systems, was developed. These"
+        },
+        {
+          "pdf_page": 11,
+          "printed_page": 9,
+          "keyword": "X Window",
+          "context": "un were two famous companies that continued to develop X window after MIT.'” X window was developed to make scientific and business computers as use"
+        },
+        {
+          "pdf_page": 23,
+          "printed_page": 21,
+          "keyword": "X Window",
+          "context": "its various functions and symbols. For example, when X window users receive E-mail from other users, the CUI will raise the flag on the mailbox sy"
+        }
+      ],
+      "body_candidate_count": 3,
+      "body_link_status": "unverified_keyword_only",
+      "source_pdf_page_endnotes": 33,
+      "note_number_authority": "editorial_sequential_not_verified_as_printed"
+    },
+    {
+      "editorial_note_id": 13,
+      "endnote_transcription": "See Anonymous, *FreeBSD* and Torvalds, *Linus Torvalds official home page* (2000).",
+      "bibliography_candidate": "Linus’s official home page",
+      "bibliography_mapping_status": "provisional_not_verified",
+      "comparison_note": "compound note; FreeBSD not independently matched",
+      "body_occurrence_candidates": [
+        {
+          "pdf_page": 4,
+          "printed_page": 2,
+          "keyword": "Linux",
+          "context": "lar operating systems for science and business such as Linux and Free Berkeley Software Distribution (FreeBSD) today. After 1993, further develop"
+        },
+        {
+          "pdf_page": 11,
+          "printed_page": 9,
+          "keyword": "Linux",
+          "context": "pular scientific and business operating system such as Linux and FreeBSD; these business and scientific operating system, which run X windows hel"
+        }
+      ],
+      "body_candidate_count": 2,
+      "body_link_status": "unverified_keyword_only",
+      "source_pdf_page_endnotes": 33,
+      "note_number_authority": "editorial_sequential_not_verified_as_printed"
+    },
+    {
+      "editorial_note_id": 14,
+      "endnote_transcription": "See Lawyer, *Plug and Play How-to* (2000) 4.",
+      "bibliography_candidate": "The Linux Plug-and-Play",
+      "bibliography_mapping_status": "provisional_not_verified",
+      "comparison_note": "approximate title match",
+      "body_occurrence_candidates": [
+        {
+          "pdf_page": 4,
+          "printed_page": 2,
+          "keyword": "plug and play",
+          "context": "have included: the invention of the Internet browser, plug and play design, the new power MAC and the latest distributions of the Windows 9x series all"
+        },
+        {
+          "pdf_page": 12,
+          "printed_page": 10,
+          "keyword": "plug and play",
+          "context": "help or just a little bit of instruction. For example, plug and play tells the software where to find hardware such as the hard drive, modems, and networ"
+        }
+      ],
+      "body_candidate_count": 2,
+      "body_link_status": "unverified_keyword_only",
+      "source_pdf_page_endnotes": 33,
+      "note_number_authority": "editorial_sequential_not_verified_as_printed"
+    },
+    {
+      "editorial_note_id": 15,
+      "endnote_transcription": "See Anonymous, *America On-Line Corporate* (2000).",
+      "bibliography_candidate": "America Online Corporate Site",
+      "bibliography_mapping_status": "provisional_not_verified",
+      "comparison_note": "clear work/title match",
+      "body_occurrence_candidates": [
+        {
+          "pdf_page": 4,
+          "printed_page": 2,
+          "keyword": "AOL",
+          "context": "improvements of CUIs and the rise of America On-Line (AOL). These CUI improvements have included: the invention of the Internet browser, plug"
+        },
+        {
+          "pdf_page": 5,
+          "printed_page": 3,
+          "keyword": "AOL",
+          "context": "society, many hackers denigrate people who use CUI or AOL. There are also many people who resist using computers and the Internet. Although ma"
+        },
+        {
+          "pdf_page": 12,
+          "printed_page": 10,
+          "keyword": "AOL",
+          "context": "The problem was solved quickly by the appearance for AOL.\" The new company, AOL, which included a new, user friendly CUI and an innovative m"
+        },
+        {
+          "pdf_page": 31,
+          "printed_page": 29,
+          "keyword": "AOL",
+          "context": "iety. After the rise of GUI, multimedia computers, and AOL, computers become friendlier and friendlier even for non-technical users. Computers"
+        }
+      ],
+      "body_candidate_count": 4,
+      "body_link_status": "unverified_keyword_only",
+      "source_pdf_page_endnotes": 33,
+      "note_number_authority": "editorial_sequential_not_verified_as_printed"
+    },
+    {
+      "editorial_note_id": 16,
+      "endnote_transcription": "See Anonymous, *555 Timer Manuals* (1993).",
+      "bibliography_candidate": "555 Timer Manuals",
+      "bibliography_mapping_status": "provisional_not_verified",
+      "comparison_note": "clear work/title match",
+      "body_occurrence_candidates": [
+        {
+          "pdf_page": 16,
+          "printed_page": 14,
+          "keyword": "555",
+          "context": "rning. My digital alarm clock embedded with timer chip 555 and rings and displays a result of a calculation that the timer chip made on the LCD"
+        }
+      ],
+      "body_candidate_count": 1,
+      "body_link_status": "unverified_keyword_only",
+      "source_pdf_page_endnotes": 33,
+      "note_number_authority": "editorial_sequential_not_verified_as_printed"
+    },
+    {
+      "editorial_note_id": 17,
+      "endnote_transcription": "See Powell, *Postmodernism for Beginner* (1998) 22.",
+      "bibliography_candidate": "Postmodernism for Beginner",
+      "bibliography_mapping_status": "provisional_not_verified",
+      "comparison_note": "title/year variants",
+      "body_occurrence_candidates": [
+        {
+          "pdf_page": 3,
+          "printed_page": 1,
+          "keyword": "Postmodernism",
+          "context": "nalyze social theorists' ideas concerning progress and postmodernism, how it relates to the invention of the CUI and my point of view of CUIs (Part III)."
+        },
+        {
+          "pdf_page": 26,
+          "printed_page": 24,
+          "keyword": "Postmodernism",
+          "context": "**Section:** III. CUI, Progress, and Postmodernism <!-- Source: original scanned PDF, page 26; selective OCR correction, not final ver"
+        }
+      ],
+      "body_candidate_count": 2,
+      "body_link_status": "unverified_keyword_only",
+      "source_pdf_page_endnotes": 33,
+      "note_number_authority": "editorial_sequential_not_verified_as_printed"
+    },
+    {
+      "editorial_note_id": 18,
+      "endnote_transcription": "See Gibson, *Neuromancer* (1983), Intro 1.",
+      "bibliography_candidate": "Neuromancer",
+      "bibliography_mapping_status": "provisional_not_verified",
+      "comparison_note": "date discrepancy (1983 vs 1984)",
+      "body_occurrence_candidates": [
+        {
+          "pdf_page": 10,
+          "printed_page": 8,
+          "keyword": "Neuromancer",
+          "context": "ividual desires.” The movie \"War Games\" and the novel \"Neuromancer\" were created from this stereotype of the hacker. According to Richard Stallman, the"
+        },
+        {
+          "pdf_page": 18,
+          "printed_page": 16,
+          "keyword": "Neuromancer",
+          "context": "d as an integral part of daily lives in the future. In Neuromancer, cyberpunks created a new virtual reality world and we are totally immersed in it.'"
+        }
+      ],
+      "body_candidate_count": 2,
+      "body_link_status": "unverified_keyword_only",
+      "source_pdf_page_endnotes": 33,
+      "note_number_authority": "editorial_sequential_not_verified_as_printed"
+    },
+    {
+      "editorial_note_id": 19,
+      "endnote_transcription": "See Anonymous, *Disneyland Report* and *Star Trek “the Experience”* official site (2000).",
+      "bibliography_candidate": "Disneyland Report",
+      "bibliography_mapping_status": "provisional_not_verified",
+      "comparison_note": "compound note; Star Trek entry also exists",
+      "body_occurrence_candidates": [
+        {
+          "pdf_page": 18,
+          "printed_page": 16,
+          "keyword": "Star Trek",
+          "context": "sually appears in science fiction movies or novels. In Star Trek, the famous science fiction television program, virtual reality is used as an integr"
+        },
+        {
+          "pdf_page": 19,
+          "printed_page": 17,
+          "keyword": "Star Tours",
+          "context": "oint that they believe they are in the real world. In “Star Tours” at Disneyland or “Star Trek ‘The Experience’\" in Las Vegas, tourists are made to be"
+        }
+      ],
+      "body_candidate_count": 2,
+      "body_link_status": "unverified_keyword_only",
+      "source_pdf_page_endnotes": 33,
+      "note_number_authority": "editorial_sequential_not_verified_as_printed"
+    },
+    {
+      "editorial_note_id": 20,
+      "endnote_transcription": "See Laurel, *The Art of Human-Computer Interface* (1990) 455.",
+      "bibliography_candidate": "The Art of Human-Computer Interface Design",
+      "bibliography_mapping_status": "provisional_not_verified",
+      "comparison_note": "shortened title in note",
+      "body_occurrence_candidates": [],
+      "body_candidate_count": 0,
+      "body_link_status": "unverified_keyword_only",
+      "source_pdf_page_endnotes": 33,
+      "note_number_authority": "editorial_sequential_not_verified_as_printed"
+    },
+    {
+      "editorial_note_id": 21,
+      "endnote_transcription": "See Anonymous, *The Mpeg Homepage* (2000).",
+      "bibliography_candidate": "The MPEG Homepage",
+      "bibliography_mapping_status": "provisional_not_verified",
+      "comparison_note": "clear work/title match",
+      "body_occurrence_candidates": [],
+      "body_candidate_count": 0,
+      "body_link_status": "unverified_keyword_only",
+      "source_pdf_page_endnotes": 33,
+      "note_number_authority": "editorial_sequential_not_verified_as_printed"
+    },
+    {
+      "editorial_note_id": 22,
+      "endnote_transcription": "See Gates, *The Road Ahead* (1995).",
+      "bibliography_candidate": "The Road Ahead",
+      "bibliography_mapping_status": "provisional_not_verified",
+      "comparison_note": "clear work/title match",
+      "body_occurrence_candidates": [
+        {
+          "pdf_page": 22,
+          "printed_page": 20,
+          "keyword": "Gates",
+          "context": "Sometimes, CUIs are useless for our daily lives - Bill Gates’s new mansion is fully computerized and implanted with well-developed CUIs, but only"
+        }
+      ],
+      "body_candidate_count": 1,
+      "body_link_status": "unverified_keyword_only",
+      "source_pdf_page_endnotes": 33,
+      "note_number_authority": "editorial_sequential_not_verified_as_printed"
+    },
+    {
+      "editorial_note_id": 23,
+      "endnote_transcription": "See Messerschmitt, *Understanding Networked Applications* (1999) 369.",
+      "bibliography_candidate": "Understanding Networked Applications",
+      "bibliography_mapping_status": "provisional_not_verified",
+      "comparison_note": "clear work/title match",
+      "body_occurrence_candidates": [],
+      "body_candidate_count": 0,
+      "body_link_status": "unverified_keyword_only",
+      "source_pdf_page_endnotes": 33,
+      "note_number_authority": "editorial_sequential_not_verified_as_printed"
+    },
+    {
+      "editorial_note_id": 24,
+      "endnote_transcription": "See Anonymous, *Xbiff2 official website* (2000).",
+      "bibliography_candidate": "Xbiff2 official site",
+      "bibliography_mapping_status": "provisional_not_verified",
+      "comparison_note": "title variant",
+      "body_occurrence_candidates": [
+        {
+          "pdf_page": 23,
+          "printed_page": 21,
+          "keyword": "Xbiff",
+          "context": "provided the user has installed an application called Xbiff.*_ In our society, there are still many improper designs around us due to the legacy"
+        }
+      ],
+      "body_candidate_count": 1,
+      "body_link_status": "unverified_keyword_only",
+      "source_pdf_page_endnotes": 33,
+      "note_number_authority": "editorial_sequential_not_verified_as_printed"
+    },
+    {
+      "editorial_note_id": 25,
+      "endnote_transcription": "See Lee, *LeeAoWeb* (2000).",
+      "bibliography_candidate": null,
+      "bibliography_mapping_status": "unmatched",
+      "comparison_note": "No direct matching bibliography entry (LeeAoWeb)",
+      "body_occurrence_candidates": [
+        {
+          "pdf_page": 25,
+          "printed_page": 23,
+          "keyword": "Lee",
+          "context": "situation worse. A contemporary Chinese intellectual, Lee Ao, argues that in his political forum television shew in Taiwan, “ As long as the A"
+        }
+      ],
+      "body_candidate_count": 1,
+      "body_link_status": "unverified_keyword_only",
+      "source_pdf_page_endnotes": 33,
+      "note_number_authority": "editorial_sequential_not_verified_as_printed"
+    },
+    {
+      "editorial_note_id": 26,
+      "endnote_transcription": "See Laurel, *The Art of Human-Computer Interface Design* (1990) 1.",
+      "bibliography_candidate": "The Art of Human-Computer Interface Design",
+      "bibliography_mapping_status": "provisional_not_verified",
+      "comparison_note": "shortened title in note",
+      "body_occurrence_candidates": [],
+      "body_candidate_count": 0,
+      "body_link_status": "unverified_keyword_only",
+      "source_pdf_page_endnotes": 33,
+      "note_number_authority": "editorial_sequential_not_verified_as_printed"
+    },
+    {
+      "editorial_note_id": 27,
+      "endnote_transcription": "See Turkle, *Life on the Screen* (1997) 255.",
+      "bibliography_candidate": "Life on the Screen",
+      "bibliography_mapping_status": "provisional_not_verified",
+      "comparison_note": "clear work/title match",
+      "body_occurrence_candidates": [
+        {
+          "pdf_page": 6,
+          "printed_page": 4,
+          "keyword": "Turkle",
+          "context": ", I will use my previous three parts to support Sherry Turkle's distinction between modern and post-modern computers in her book Life on the Scree"
+        },
+        {
+          "pdf_page": 31,
+          "printed_page": 29,
+          "keyword": "Life on the Screen",
+          "context": "modernism computers (Computers with CUIs) in her book *Life on the Screen*. [Editorial uncertainty: the referent of “her” and the preceding reference are uncl"
+        }
+      ],
+      "body_candidate_count": 2,
+      "body_link_status": "unverified_keyword_only",
+      "source_pdf_page_endnotes": 33,
+      "note_number_authority": "editorial_sequential_not_verified_as_printed"
+    },
+    {
+      "editorial_note_id": 28,
+      "endnote_transcription": "See Manders, *In the Absence of the Sacred* (1991) 75.",
+      "bibliography_candidate": "In the Absence of the Sacred",
+      "bibliography_mapping_status": "provisional_not_verified",
+      "comparison_note": "surname Mander vs Manders",
+      "body_occurrence_candidates": [],
+      "body_candidate_count": 0,
+      "body_link_status": "unverified_keyword_only",
+      "source_pdf_page_endnotes": 33,
+      "note_number_authority": "editorial_sequential_not_verified_as_printed"
+    },
+    {
+      "editorial_note_id": 29,
+      "endnote_transcription": "See Powell, *Postmodernism for Beginner* (1997) 11.",
+      "bibliography_candidate": "Postmodernism for Beginner",
+      "bibliography_mapping_status": "provisional_not_verified",
+      "comparison_note": "title/year variants",
+      "body_occurrence_candidates": [
+        {
+          "pdf_page": 3,
+          "printed_page": 1,
+          "keyword": "postmodernism",
+          "context": "nalyze social theorists' ideas concerning progress and postmodernism, how it relates to the invention of the CUI and my point of view of CUIs (Part III)."
+        },
+        {
+          "pdf_page": 26,
+          "printed_page": 24,
+          "keyword": "postmodernism",
+          "context": "**Section:** III. CUI, Progress, and Postmodernism <!-- Source: original scanned PDF, page 26; selective OCR correction, not final ver"
+        }
+      ],
+      "body_candidate_count": 2,
+      "body_link_status": "unverified_keyword_only",
+      "source_pdf_page_endnotes": 33,
+      "note_number_authority": "editorial_sequential_not_verified_as_printed"
+    },
+    {
+      "editorial_note_id": 30,
+      "endnote_transcription": "See Gottlieb, *Marxism* (1992) 18.",
+      "bibliography_candidate": "Marxism: Origins, Betrayal, Rebirth",
+      "bibliography_mapping_status": "provisional_not_verified",
+      "comparison_note": "shortened title",
+      "body_occurrence_candidates": [
+        {
+          "pdf_page": 26,
+          "printed_page": 24,
+          "keyword": "Marx",
+          "context": "ogressing. Famous intellectuals Francis Bacon and Karl Marx were big believers in progress; they believed that progress would lead humanity to s"
+        }
+      ],
+      "body_candidate_count": 1,
+      "body_link_status": "unverified_keyword_only",
+      "source_pdf_page_endnotes": 33,
+      "note_number_authority": "editorial_sequential_not_verified_as_printed"
+    },
+    {
+      "editorial_note_id": 31,
+      "endnote_transcription": "See Powell, *Postmodernism for Beginner* (1997) 73.",
+      "bibliography_candidate": "Postmodernism for Beginner",
+      "bibliography_mapping_status": "provisional_not_verified",
+      "comparison_note": "title/year variants",
+      "body_occurrence_candidates": [
+        {
+          "pdf_page": 3,
+          "printed_page": 1,
+          "keyword": "postmodernism",
+          "context": "nalyze social theorists' ideas concerning progress and postmodernism, how it relates to the invention of the CUI and my point of view of CUIs (Part III)."
+        },
+        {
+          "pdf_page": 26,
+          "printed_page": 24,
+          "keyword": "postmodernism",
+          "context": "**Section:** III. CUI, Progress, and Postmodernism <!-- Source: original scanned PDF, page 26; selective OCR correction, not final ver"
+        }
+      ],
+      "body_candidate_count": 2,
+      "body_link_status": "unverified_keyword_only",
+      "source_pdf_page_endnotes": 33,
+      "note_number_authority": "editorial_sequential_not_verified_as_printed"
+    },
+    {
+      "editorial_note_id": 32,
+      "endnote_transcription": "See Cowan Schwartz, *A Social History of American Technology* (1997) 208.",
+      "bibliography_candidate": "A Social History of American Technology",
+      "bibliography_mapping_status": "provisional_not_verified",
+      "comparison_note": "date discrepancy (1997 vs 2000)",
+      "body_occurrence_candidates": [],
+      "body_candidate_count": 0,
+      "body_link_status": "unverified_keyword_only",
+      "source_pdf_page_endnotes": 33,
+      "note_number_authority": "editorial_sequential_not_verified_as_printed"
+    },
+    {
+      "editorial_note_id": 33,
+      "endnote_transcription": "See Powell, *Postmodernism for Beginner* (1997) 9.",
+      "bibliography_candidate": "Postmodernism for Beginner",
+      "bibliography_mapping_status": "provisional_not_verified",
+      "comparison_note": "title/year variants",
+      "body_occurrence_candidates": [
+        {
+          "pdf_page": 3,
+          "printed_page": 1,
+          "keyword": "postmodernism",
+          "context": "nalyze social theorists' ideas concerning progress and postmodernism, how it relates to the invention of the CUI and my point of view of CUIs (Part III)."
+        },
+        {
+          "pdf_page": 26,
+          "printed_page": 24,
+          "keyword": "postmodernism",
+          "context": "**Section:** III. CUI, Progress, and Postmodernism <!-- Source: original scanned PDF, page 26; selective OCR correction, not final ver"
+        }
+      ],
+      "body_candidate_count": 2,
+      "body_link_status": "unverified_keyword_only",
+      "source_pdf_page_endnotes": 33,
+      "note_number_authority": "editorial_sequential_not_verified_as_printed"
+    },
+    {
+      "editorial_note_id": 34,
+      "endnote_transcription": "See Brennan, *Max Weber on Power and Social Stratification* (1997) 249.",
+      "bibliography_candidate": "Max Weber on Power and Social Stratification",
+      "bibliography_mapping_status": "provisional_not_verified",
+      "comparison_note": "clear work/title match",
+      "body_occurrence_candidates": [
+        {
+          "pdf_page": 6,
+          "printed_page": 4,
+          "keyword": "Weber",
+          "context": "tard's theory and what I know of CUIs to show that Max Weber's idea of the Iron Cage, the future would be an iron prison of reason and bureaucrac"
+        },
+        {
+          "pdf_page": 28,
+          "printed_page": 26,
+          "keyword": "Weber",
+          "context": "*Navigation hint (editorial): III.b — Max Weber’s Iron Cage* <!-- Source: original scanned PDF, page 28; selective OCR correction,"
+        },
+        {
+          "pdf_page": 30,
+          "printed_page": 28,
+          "keyword": "Weber",
+          "context": "life. In front of these post-modernism artifacts, Max Weber’s Iron Cage seems to be rusty or even to be falling apart."
+        },
+        {
+          "pdf_page": 32,
+          "printed_page": 30,
+          "keyword": "Weber",
+          "context": "invalidated “human centered” modernist theory. In Max Weber's view, the future will evolve into an iron prison of reason and bureaucracy. It is"
+        }
+      ],
+      "body_candidate_count": 4,
+      "body_link_status": "unverified_keyword_only",
+      "source_pdf_page_endnotes": 33,
+      "note_number_authority": "editorial_sequential_not_verified_as_printed"
+    }
+  ]
+}

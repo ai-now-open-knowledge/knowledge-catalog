@@ -1,0 +1,25 @@
+{
+  "review": "Review 9",
+  "verification_mode": "targeted_conclusion_printed_text_rereading",
+  "source_pdf": "Thesis - University of California, Berkeley.pdf",
+  "source_sha256": "aec12ffdfd0dc6ab7df3c5d64e46f75f5ede14157a0948691d8303b110e5e030",
+  "pdf_pages_reinspected": [
+    31,
+    32
+  ],
+  "restored_passages": [
+    {
+      "pdf_page": 32,
+      "printed_page": 30,
+      "phrase": "these elites should not work for capitalists who use post-modern technologies",
+      "status": "printed_words_recovered_from_high_resolution_scan",
+      "handwriting_status": "separate_unverified_layer"
+    }
+  ],
+  "body_note_positions_verified_in_review8": 34,
+  "body_note_to_endnote_mapping": "provisional",
+  "full_second_pass_verbatim": false,
+  "independent_second_reader": false,
+  "pdf_modified": false,
+  "github_published": false
+}

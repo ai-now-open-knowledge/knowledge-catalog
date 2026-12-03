@@ -1,0 +1,32 @@
+{
+  "review": "5",
+  "source_pdf": "Thesis - University of California, Berkeley.pdf",
+  "pdf_pages": [
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32
+  ],
+  "printed_pages": [
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30
+  ],
+  "part_iii_review": "selective OCR repair, not fully proofread",
+  "conclusion_review": "first-pass visual re-transcription, one unresolved obscured passage",
+  "previous_review": "4",
+  "original_pdf_sha256": "aec12ffdfd0dc6ab7df3c5d64e46f75f5ede14157a0948691d8303b110e5e030",
+  "changes": [
+    "raw/berkeley-senior-thesis-review5.md",
+    "review/part-iii-transcription.md",
+    "review/conclusion-transcription.md",
+    "review/part-iii-conclusion-editorial-register.md"
+  ]
+}

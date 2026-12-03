@@ -1,0 +1,330 @@
+{
+  "source_pdf_total_pages": 36,
+  "review_baseline": "Review 5",
+  "page_status": [
+    {
+      "pdf_page": 1,
+      "printed_page": null,
+      "section": "cover",
+      "review_stage": "ocr_only",
+      "line_by_line_dual_proofreading": false,
+      "ready_for_scholarly_quotation": false,
+      "notes": "Printed page text requires verification before citation; editor notes are separate."
+    },
+    {
+      "pdf_page": 2,
+      "printed_page": null,
+      "section": "contents",
+      "review_stage": "ocr_only",
+      "line_by_line_dual_proofreading": false,
+      "ready_for_scholarly_quotation": false,
+      "notes": "Printed page text requires verification before citation; editor notes are separate."
+    },
+    {
+      "pdf_page": 3,
+      "printed_page": 1,
+      "section": "introduction",
+      "review_stage": "first_pass_visual_review",
+      "line_by_line_dual_proofreading": false,
+      "ready_for_scholarly_quotation": false,
+      "notes": "Printed page text requires verification before citation; editor notes are separate."
+    },
+    {
+      "pdf_page": 4,
+      "printed_page": 2,
+      "section": "introduction",
+      "review_stage": "first_pass_visual_review",
+      "line_by_line_dual_proofreading": false,
+      "ready_for_scholarly_quotation": false,
+      "notes": "Printed page text requires verification before citation; editor notes are separate."
+    },
+    {
+      "pdf_page": 5,
+      "printed_page": 3,
+      "section": "introduction",
+      "review_stage": "first_pass_visual_review",
+      "line_by_line_dual_proofreading": false,
+      "ready_for_scholarly_quotation": false,
+      "notes": "Printed page text requires verification before citation; editor notes are separate."
+    },
+    {
+      "pdf_page": 6,
+      "printed_page": 4,
+      "section": "introduction",
+      "review_stage": "first_pass_visual_review",
+      "line_by_line_dual_proofreading": false,
+      "ready_for_scholarly_quotation": false,
+      "notes": "Printed page text requires verification before citation; editor notes are separate."
+    },
+    {
+      "pdf_page": 7,
+      "printed_page": 5,
+      "section": "part-i",
+      "review_stage": "first_pass_visual_review",
+      "line_by_line_dual_proofreading": false,
+      "ready_for_scholarly_quotation": false,
+      "notes": "Printed page text requires verification before citation; editor notes are separate."
+    },
+    {
+      "pdf_page": 8,
+      "printed_page": 6,
+      "section": "part-i",
+      "review_stage": "first_pass_visual_review",
+      "line_by_line_dual_proofreading": false,
+      "ready_for_scholarly_quotation": false,
+      "notes": "Printed page text requires verification before citation; editor notes are separate."
+    },
+    {
+      "pdf_page": 9,
+      "printed_page": 7,
+      "section": "part-i",
+      "review_stage": "first_pass_visual_review",
+      "line_by_line_dual_proofreading": false,
+      "ready_for_scholarly_quotation": false,
+      "notes": "Printed page text requires verification before citation; editor notes are separate."
+    },
+    {
+      "pdf_page": 10,
+      "printed_page": 8,
+      "section": "part-i",
+      "review_stage": "first_pass_visual_review",
+      "line_by_line_dual_proofreading": false,
+      "ready_for_scholarly_quotation": false,
+      "notes": "Printed page text requires verification before citation; editor notes are separate."
+    },
+    {
+      "pdf_page": 11,
+      "printed_page": 9,
+      "section": "part-i",
+      "review_stage": "first_pass_visual_review",
+      "line_by_line_dual_proofreading": false,
+      "ready_for_scholarly_quotation": false,
+      "notes": "Printed page text requires verification before citation; editor notes are separate."
+    },
+    {
+      "pdf_page": 12,
+      "printed_page": 10,
+      "section": "part-i",
+      "review_stage": "first_pass_visual_review",
+      "line_by_line_dual_proofreading": false,
+      "ready_for_scholarly_quotation": false,
+      "notes": "Printed page text requires verification before citation; editor notes are separate."
+    },
+    {
+      "pdf_page": 13,
+      "printed_page": 11,
+      "section": "part-i",
+      "review_stage": "first_pass_visual_review",
+      "line_by_line_dual_proofreading": false,
+      "ready_for_scholarly_quotation": false,
+      "notes": "Printed page text requires verification before citation; editor notes are separate."
+    },
+    {
+      "pdf_page": 14,
+      "printed_page": 12,
+      "section": "part-i",
+      "review_stage": "first_pass_visual_review",
+      "line_by_line_dual_proofreading": false,
+      "ready_for_scholarly_quotation": false,
+      "notes": "Printed page text requires verification before citation; editor notes are separate."
+    },
+    {
+      "pdf_page": 15,
+      "printed_page": 13,
+      "section": "part-ii",
+      "review_stage": "selective_ocr_cleanup",
+      "line_by_line_dual_proofreading": false,
+      "ready_for_scholarly_quotation": false,
+      "notes": "Printed page text requires verification before citation; editor notes are separate."
+    },
+    {
+      "pdf_page": 16,
+      "printed_page": 14,
+      "section": "part-ii",
+      "review_stage": "selective_ocr_cleanup",
+      "line_by_line_dual_proofreading": false,
+      "ready_for_scholarly_quotation": false,
+      "notes": "Printed page text requires verification before citation; editor notes are separate."
+    },
+    {
+      "pdf_page": 17,
+      "printed_page": 15,
+      "section": "part-ii",
+      "review_stage": "selective_ocr_cleanup",
+      "line_by_line_dual_proofreading": false,
+      "ready_for_scholarly_quotation": false,
+      "notes": "Printed page text requires verification before citation; editor notes are separate."
+    },
+    {
+      "pdf_page": 18,
+      "printed_page": 16,
+      "section": "part-ii",
+      "review_stage": "selective_ocr_cleanup",
+      "line_by_line_dual_proofreading": false,
+      "ready_for_scholarly_quotation": false,
+      "notes": "Printed page text requires verification before citation; editor notes are separate."
+    },
+    {
+      "pdf_page": 19,
+      "printed_page": 17,
+      "section": "part-ii",
+      "review_stage": "selective_ocr_cleanup",
+      "line_by_line_dual_proofreading": false,
+      "ready_for_scholarly_quotation": false,
+      "notes": "Printed page text requires verification before citation; editor notes are separate."
+    },
+    {
+      "pdf_page": 20,
+      "printed_page": 18,
+      "section": "part-ii",
+      "review_stage": "selective_ocr_cleanup",
+      "line_by_line_dual_proofreading": false,
+      "ready_for_scholarly_quotation": false,
+      "notes": "Printed page text requires verification before citation; editor notes are separate."
+    },
+    {
+      "pdf_page": 21,
+      "printed_page": 19,
+      "section": "part-ii",
+      "review_stage": "selective_ocr_cleanup",
+      "line_by_line_dual_proofreading": false,
+      "ready_for_scholarly_quotation": false,
+      "notes": "Printed page text requires verification before citation; editor notes are separate."
+    },
+    {
+      "pdf_page": 22,
+      "printed_page": 20,
+      "section": "part-ii",
+      "review_stage": "selective_ocr_cleanup",
+      "line_by_line_dual_proofreading": false,
+      "ready_for_scholarly_quotation": false,
+      "notes": "Printed page text requires verification before citation; editor notes are separate."
+    },
+    {
+      "pdf_page": 23,
+      "printed_page": 21,
+      "section": "part-ii",
+      "review_stage": "selective_ocr_cleanup",
+      "line_by_line_dual_proofreading": false,
+      "ready_for_scholarly_quotation": false,
+      "notes": "Printed page text requires verification before citation; editor notes are separate."
+    },
+    {
+      "pdf_page": 24,
+      "printed_page": 22,
+      "section": "part-ii",
+      "review_stage": "selective_ocr_cleanup",
+      "line_by_line_dual_proofreading": false,
+      "ready_for_scholarly_quotation": false,
+      "notes": "Printed page text requires verification before citation; editor notes are separate."
+    },
+    {
+      "pdf_page": 25,
+      "printed_page": 23,
+      "section": "part-ii",
+      "review_stage": "selective_ocr_cleanup",
+      "line_by_line_dual_proofreading": false,
+      "ready_for_scholarly_quotation": false,
+      "notes": "Printed page text requires verification before citation; editor notes are separate."
+    },
+    {
+      "pdf_page": 26,
+      "printed_page": 24,
+      "section": "part-iii",
+      "review_stage": "first_pass_visual_review",
+      "line_by_line_dual_proofreading": false,
+      "ready_for_scholarly_quotation": false,
+      "notes": "Printed page text requires verification before citation; editor notes are separate."
+    },
+    {
+      "pdf_page": 27,
+      "printed_page": 25,
+      "section": "part-iii",
+      "review_stage": "first_pass_visual_review",
+      "line_by_line_dual_proofreading": false,
+      "ready_for_scholarly_quotation": false,
+      "notes": "Printed page text requires verification before citation; editor notes are separate."
+    },
+    {
+      "pdf_page": 28,
+      "printed_page": 26,
+      "section": "part-iii",
+      "review_stage": "first_pass_visual_review",
+      "line_by_line_dual_proofreading": false,
+      "ready_for_scholarly_quotation": false,
+      "notes": "Printed page text requires verification before citation; editor notes are separate."
+    },
+    {
+      "pdf_page": 29,
+      "printed_page": 27,
+      "section": "part-iii",
+      "review_stage": "first_pass_visual_review",
+      "line_by_line_dual_proofreading": false,
+      "ready_for_scholarly_quotation": false,
+      "notes": "Printed page text requires verification before citation; editor notes are separate."
+    },
+    {
+      "pdf_page": 30,
+      "printed_page": 28,
+      "section": "part-iii",
+      "review_stage": "first_pass_visual_review",
+      "line_by_line_dual_proofreading": false,
+      "ready_for_scholarly_quotation": false,
+      "notes": "Printed page text requires verification before citation; editor notes are separate."
+    },
+    {
+      "pdf_page": 31,
+      "printed_page": 29,
+      "section": "conclusion",
+      "review_stage": "first_pass_visual_review",
+      "line_by_line_dual_proofreading": false,
+      "ready_for_scholarly_quotation": false,
+      "notes": "Printed page text requires verification before citation; editor notes are separate."
+    },
+    {
+      "pdf_page": 32,
+      "printed_page": 30,
+      "section": "conclusion",
+      "review_stage": "first_pass_visual_review",
+      "line_by_line_dual_proofreading": false,
+      "ready_for_scholarly_quotation": false,
+      "notes": "Printed page text requires verification before citation; editor notes are separate."
+    },
+    {
+      "pdf_page": 33,
+      "printed_page": null,
+      "section": "endnotes",
+      "review_stage": "first_pass_visual_review",
+      "line_by_line_dual_proofreading": false,
+      "ready_for_scholarly_quotation": false,
+      "notes": "Printed page text requires verification before citation; editor notes are separate."
+    },
+    {
+      "pdf_page": 34,
+      "printed_page": null,
+      "section": "bibliography",
+      "review_stage": "first_pass_visual_review",
+      "line_by_line_dual_proofreading": false,
+      "ready_for_scholarly_quotation": false,
+      "notes": "Printed page text requires verification before citation; editor notes are separate."
+    },
+    {
+      "pdf_page": 35,
+      "printed_page": null,
+      "section": "bibliography",
+      "review_stage": "first_pass_visual_review",
+      "line_by_line_dual_proofreading": false,
+      "ready_for_scholarly_quotation": false,
+      "notes": "Printed page text requires verification before citation; editor notes are separate."
+    },
+    {
+      "pdf_page": 36,
+      "printed_page": null,
+      "section": "bibliography",
+      "review_stage": "first_pass_visual_review",
+      "line_by_line_dual_proofreading": false,
+      "ready_for_scholarly_quotation": false,
+      "notes": "Printed page text requires verification before citation; editor notes are separate."
+    }
+  ]
+}

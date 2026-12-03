@@ -1,0 +1,53 @@
+{
+  "review": "Review 7",
+  "status": "partial_verbatim_anchor_verification",
+  "source_pdf_sha256": "aec12ffdfd0dc6ab7df3c5d64e46f75f5ede14157a0948691d8303b110e5e030",
+  "body_superscripts_verified": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "body_pages_inspected": [
+    7,
+    8,
+    9,
+    10
+  ],
+  "endnotes_page_inspected": 33,
+  "endnote_text_links": "provisional_sequence_only",
+  "remaining_body_superscripts_unverified": [
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34
+  ],
+  "original_thesis_modified": false,
+  "review6_transcript_preserved": true
+}

@@ -1,0 +1,31 @@
+{
+  "edition": "Review 14 — Scholarly Consistency Audit",
+  "source_pdf": "Thesis - University of California, Berkeley.pdf",
+  "source_pdf_sha256": "aec12ffdfd0dc6ab7df3c5d64e46f75f5ede14157a0948691d8303b110e5e030",
+  "basis": "Review 13 source files and prior scan-derived registers; machine-check of structural consistency. Not an independent scan-based text reread.",
+  "pdf_total_pages": 36,
+  "body_pdf_page_range": [
+    3,
+    32
+  ],
+  "body_pages_with_consistent_navigation_headings": 30,
+  "body_superscript_register_count": 34,
+  "body_superscript_range": [
+    1,
+    34
+  ],
+  "endnotes_reading_transcription_entries": 34,
+  "bibliography_reading_transcription_entries": 28,
+  "body_marker_endnote_correspondence": "provisional_sequential_mapping",
+  "body_markup_counts": {
+    "html_sup_tags": 23,
+    "explicit_printed_superscript_brackets": 6
+  },
+  "internal_relative_links_inspected": 191,
+  "broken_internal_relative_links": 0,
+  "broken_internal_relative_links_examples": [],
+  "verbatim_transcript_approved": false,
+  "fully_verified_endnotes_to_bibliography_mapping": false,
+  "historical_claims_externally_fact_checked": false,
+  "original_thesis_prose_modified": false
+}
